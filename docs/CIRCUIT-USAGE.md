@@ -1,6 +1,7 @@
 # Circuit Framework — 标准化使用方案
 
-> HelloRC 项目中**偏向通讯传输**的那一层，独立命名为 **Circuit framework**：
+> HelloRC 项目（中文名：**摄提格**，取《尔雅·释天》岁星纪年"太岁在寅曰摄提格"）中
+> **偏向通讯传输**的那一层，独立命名为 **Circuit framework**：
 > 线协议定义（Codable 消息枚举 + NDJSON 分帧）+ Network framework 双端传输
 > （客户端 NWConnection / 服务端 NWListener）。本文是它的规格与标准化接入方案。
 > 许可：MIT（见仓库根 `LICENSE`）。参考实现：HelloRC（扫码动态面板遥控）。
