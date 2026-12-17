@@ -1,0 +1,64 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · A · 阶段3（绿·列表）",
+  "nodes": [
+    {
+      "id": "status.eq",
+      "type": "text",
+      "label": "EQ 预设",
+      "value": "Vocal",
+      "color": "#30D158"
+    },
+    {
+      "id": "status.source",
+      "type": "text",
+      "label": "当前输入",
+      "value": "HDMI 1",
+      "color": "#30D158"
+    },
+    {
+      "id": "output",
+      "type": "group",
+      "label": "输出",
+      "color": "#30D158",
+      "children": [
+        {
+          "id": "out.front",
+          "type": "slider",
+          "label": "主声道",
+          "min": 0,
+          "max": 100,
+          "value": 70,
+          "action": "amp.out.front",
+          "color": "#34C759"
+        },
+        {
+          "id": "out.center",
+          "type": "slider",
+          "label": "中置",
+          "min": 0,
+          "max": 100,
+          "value": 50,
+          "action": "amp.out.center",
+          "color": "#34C759"
+        },
+        {
+          "id": "out.sub",
+          "type": "toggle",
+          "label": "低音炮",
+          "action": "amp.out.sub",
+          "value": true,
+          "color": "#30D158"
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "type": "toggle",
+      "label": "电源",
+      "action": "amp.power",
+      "value": true,
+      "color": "#30D158"
+    }
+  ]
+}

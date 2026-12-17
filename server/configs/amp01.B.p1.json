@@ -1,0 +1,38 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · B · 阶段1（红·列表）",
+  "nodes": [
+    {
+      "id": "power",
+      "type": "toggle",
+      "label": "电源",
+      "action": "amp.power",
+      "value": false,
+      "color": "#FF375F"
+    },
+    {
+      "id": "volume",
+      "type": "slider",
+      "label": "音量",
+      "min": 0,
+      "max": 100,
+      "value": 45,
+      "action": "amp.volume",
+      "color": "#FF375F"
+    },
+    {
+      "id": "mute",
+      "type": "button",
+      "label": "静音",
+      "action": "amp.mute",
+      "color": "#FF375F"
+    },
+    {
+      "id": "status.level",
+      "type": "text",
+      "label": "输出电平",
+      "value": "-3.2 dB",
+      "color": "#FF6482"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · B · 阶段2（青·网格）",
+  "layout": "grid",
+  "nodes": [
+    {
+      "id": "soundstage",
+      "type": "group",
+      "label": "声场",
+      "color": "#40C8E0",
+      "children": [
+        {
+          "id": "ss.width",
+          "type": "slider",
+          "label": "声场宽度",
+          "min": 0,
+          "max": 100,
+          "value": 75,
+          "action": "amp.ss.width",
+          "color": "#8AD8E8"
+        },
+        {
+          "id": "ss.depth",
+          "type": "slider",
+          "label": "声场纵深",
+          "min": 0,
+          "max": 100,
+          "value": 40,
+          "action": "amp.ss.depth",
+          "color": "#8AD8E8"
+        },
+        {
+          "id": "ss.virtual",
+          "type": "toggle",
+          "label": "虚拟环绕",
+          "action": "amp.ss.virtual",
+          "value": false,
+          "color": "#40C8E0"
+        }
+      ]
+    },
+    {
+      "id": "ss.mode",
+      "type": "text",
+      "label": "声场模式",
+      "value": "Ambience",
+      "color": "#8AD8E8"
+    },
+    {
+      "id": "input.gain",
+      "type": "slider",
+      "label": "输入增益",
+      "min": -6,
+      "max": 6,
+      "value": 2,
+      "action": "amp.input.gain",
+      "color": "#40C8E0"
+    }
+  ]
+}

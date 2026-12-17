@@ -1,0 +1,65 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · A · 阶段2（橙·网格）",
+  "layout": "grid",
+  "nodes": [
+    {
+      "id": "power",
+      "type": "toggle",
+      "label": "电源",
+      "action": "amp.power",
+      "value": false,
+      "color": "#FF9F0A"
+    },
+    {
+      "id": "input.gain",
+      "type": "slider",
+      "label": "输入增益",
+      "min": -6,
+      "max": 6,
+      "value": 0,
+      "action": "amp.input.gain",
+      "color": "#FF9F0A"
+    },
+    {
+      "id": "soundstage",
+      "type": "group",
+      "label": "声场",
+      "color": "#FF9F0A",
+      "children": [
+        {
+          "id": "ss.width",
+          "type": "slider",
+          "label": "声场宽度",
+          "min": 0,
+          "max": 100,
+          "value": 60,
+          "action": "amp.ss.width",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "ss.mode",
+          "type": "text",
+          "label": "声场模式",
+          "value": "Stereo",
+          "color": "#FFD60A"
+        },
+        {
+          "id": "ss.virtual",
+          "type": "toggle",
+          "label": "虚拟环绕",
+          "action": "amp.ss.virtual",
+          "value": true,
+          "color": "#FFD60A"
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "type": "button",
+      "label": "校零",
+      "action": "amp.zero",
+      "color": "#FF9F0A"
+    }
+  ]
+}

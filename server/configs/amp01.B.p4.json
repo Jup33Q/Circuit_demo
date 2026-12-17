@@ -1,0 +1,47 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · B · 阶段4（靛·网格·反序）",
+  "layout": "grid",
+  "nodes": [
+    {
+      "id": "input.gain",
+      "type": "slider",
+      "label": "输入增益",
+      "min": -6,
+      "max": 6,
+      "value": -2,
+      "action": "amp.input.gain",
+      "color": "#5E5CE6"
+    },
+    {
+      "id": "soundstage",
+      "type": "group",
+      "label": "声场",
+      "color": "#5E5CE6",
+      "children": [
+        {
+          "id": "ss.mode",
+          "type": "text",
+          "label": "声场模式",
+          "value": "Studio",
+          "color": "#7D7AFF"
+        },
+        {
+          "id": "ss.virtual",
+          "type": "toggle",
+          "label": "虚拟环绕",
+          "action": "amp.ss.virtual",
+          "value": true,
+          "color": "#7D7AFF"
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "type": "button",
+      "label": "校零",
+      "action": "amp.zero",
+      "color": "#5E5CE6"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+# 构建 / 运行产物
+.tmp/
+server/hellorcd
+server/testclient
+tools/qr-*.png
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store

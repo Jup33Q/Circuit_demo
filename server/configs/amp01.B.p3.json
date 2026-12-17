@@ -1,0 +1,59 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · B · 阶段3（黄·列表）",
+  "nodes": [
+    {
+      "id": "status.eq",
+      "type": "text",
+      "label": "EQ 预设",
+      "value": "Live",
+      "color": "#FFD60A"
+    },
+    {
+      "id": "tone",
+      "type": "group",
+      "label": "音色",
+      "color": "#FFD60A",
+      "children": [
+        {
+          "id": "tone.bass",
+          "type": "slider",
+          "label": "低音",
+          "min": -10,
+          "max": 10,
+          "value": 5,
+          "action": "amp.tone.bass",
+          "color": "#FFE45C"
+        },
+        {
+          "id": "tone.treble",
+          "type": "slider",
+          "label": "高音",
+          "min": -10,
+          "max": 10,
+          "value": 1,
+          "action": "amp.tone.treble",
+          "color": "#FFE45C"
+        },
+        {
+          "id": "tone.loudness",
+          "type": "toggle",
+          "label": "响度补偿",
+          "action": "amp.tone.loudness",
+          "value": false,
+          "color": "#FFD60A"
+        }
+      ]
+    },
+    {
+      "id": "volume",
+      "type": "slider",
+      "label": "音量",
+      "min": 0,
+      "max": 100,
+      "value": 60,
+      "action": "amp.volume",
+      "color": "#FFD60A"
+    }
+  ]
+}

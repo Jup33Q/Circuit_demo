@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!--
+  等价参考：HelloRC 工程需要的 Info.plist 关键项。
+
+  推荐做法（无需物理 Info.plist 文件）：
+    Xcode 导航栏选中 HelloRC 工程 > TARGETS 选 HelloRC > "Info" 标签页：
+      1) "URL Types" 点 + ：Identifier 随意（如 com.example.hellorc.urltypes），
+         URL Schemes 填 hellorc，Role 保持 Viewer；
+      2) 不需要 Custom iOS Target Properties：
+         - 扫码使用系统相机 App（识别 QR 后点链接条拉起本 App），App 内无相机代码，
+           因此不需要 NSCameraUsageDescription；
+         - 传输层为 Network framework TCP，不经过 ATS，也不需要 NSAppTransportSecurity。
+
+  下面 XML 与上述操作等价，供核对/使用物理 Info.plist 的工程参考。
+-->
+<plist version="1.0">
+<dict>
+	<!-- 1) URL scheme：让 hellorc://device/<id> 能拉起 App -->
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>CFBundleURLName</key>
+			<string>com.example.hellorc</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>hellorc</string>
+			</array>
+		</dict>
+	</array>
+	<!-- 2) ATS：传输层已改为 Network framework（NWConnection/TCP），
+	     不再经过 URLSession/HTTP，因此**不需要** ATS 例外。
+	     仅当回退使用 server.py 的 HTTP 调试路径时才加：
+	     <key>NSAppTransportSecurity</key>
+	     <dict><key>NSAllowsArbitraryLoads</key><true/></dict> -->
+</dict>
+</plist>

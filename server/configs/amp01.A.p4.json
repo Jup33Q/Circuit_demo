@@ -1,0 +1,52 @@
+{
+  "deviceId": "amp01",
+  "title": "amp01 · A · 阶段4（紫·网格·反序）",
+  "layout": "grid",
+  "nodes": [
+    {
+      "id": "tone",
+      "type": "group",
+      "label": "音色",
+      "color": "#BF5AF2",
+      "children": [
+        {
+          "id": "tone.bass",
+          "type": "slider",
+          "label": "低音",
+          "min": -10,
+          "max": 10,
+          "value": -3,
+          "action": "amp.tone.bass",
+          "color": "#DA8FFF"
+        },
+        {
+          "id": "tone.treble",
+          "type": "slider",
+          "label": "高音",
+          "min": -10,
+          "max": 10,
+          "value": 4,
+          "action": "amp.tone.treble",
+          "color": "#DA8FFF"
+        }
+      ]
+    },
+    {
+      "id": "mute",
+      "type": "button",
+      "label": "静音",
+      "action": "amp.mute",
+      "color": "#BF5AF2"
+    },
+    {
+      "id": "volume",
+      "type": "slider",
+      "label": "音量",
+      "min": 0,
+      "max": 100,
+      "value": 20,
+      "action": "amp.volume",
+      "color": "#BF5AF2"
+    }
+  ]
+}
